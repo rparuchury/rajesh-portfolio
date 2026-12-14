@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rajesh Paruchury’s software and data engineering portfolio.">
+<title>Rajesh Paruchury | Data Engineering Portfolio</title>
+<style>
+:root{color-scheme:light;--paper:#f8f7f3;--ink:#172726;--muted:#495b58;--accent:#166653;--line:#d6ded8}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}a{color:var(--accent);text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}main,nav,footer{width:min(1080px,calc(100% - 40px));margin:auto}nav{display:flex;justify-content:space-between;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);font-weight:650}
+.hero{padding:75px 0 68px}.eyebrow{color:var(--accent);font-size:.83rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+h1,h2,h3,p{margin:0}h1{font:clamp(3rem,9vw,7rem)/.99 Georgia,serif;letter-spacing:-.065em;margin:14px 0 23px}h2{font:clamp(2rem,5vw,3rem)/1.1 Georgia,serif;letter-spacing:-.03em}h3{font:1.48rem/1.2 Georgia,serif}.lead{font-size:1.2rem;max-width:660px;color:var(--muted)}.credential{margin-top:22px;font-weight:650}.projects{border-top:1px solid var(--line);padding:34px 0 70px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}article{display:flex;flex-direction:column;gap:15px;border:1px solid var(--line);background:white;border-radius:12px;padding:23px}article p{color:var(--muted)}article a{margin-top:auto;font-weight:650}.stack{font-size:.87rem}footer{padding:24px 0 45px;border-top:1px solid var(--line);color:var(--muted)}@media(max-width:760px){.grid{grid-template-columns:1fr}.hero{padding:54px 0}}
+</style>
+</head>
+<body>
+<nav aria-label="Primary"><a href="#projects">Projects</a><a href="https://www.linkedin.com/in/rajesh-p-38a417335/">LinkedIn</a></nav>
+<main>
+<header class="hero">
+<p class="eyebrow">Software &amp; Data Engineering</p>
+<h1>Rajesh Paruchury</h1>
+<p class="lead">I build backend services and data pipelines for financial services and healthcare. These portfolio demos explore how reliable data supports analytics, pipeline troubleshooting, and fraud review.</p>
+<p class="credential">AWS Certified Data Engineer – Associate</p>
+</header>
+<section class="projects" id="projects">
+<h2>Selected projects</h2>
+<div class="grid">
+<article><h3>Stock Market Data Pipeline</h3><p>Validate daily price data and load it into a database that supports reruns without duplicate rows.</p><p class="stack">Python · CSV · SQLite</p><a href="stock_pipeline.py">View stock pipeline source</a></article>
+<article><h3>Pipeline Monitoring Assistant</h3><p>Use run status and refresh timestamps to explain why report data is stale or why the cause is still unknown.</p><p class="stack">Python · JSON · Freshness checks</p><a href="pipeline_monitor.py">View monitoring source</a></article>
+<article><h3>Card Transaction Fraud Detection</h3><p>Compare a rules baseline with logistic regression at the same review volume using synthetic transactions.</p><p class="stack">Python · scikit-learn · Synthetic data</p><a href="fraud_detection.py">View fraud detection source</a></article>
+</div>
+</section>
+</main>
+<footer>Independent portfolio demos using synthetic data.</footer>
+</body>
+</html>
